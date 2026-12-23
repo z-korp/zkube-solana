@@ -82,7 +82,7 @@ that class:
 | herdr-core | Terminals for agents, shown in herdr-app under the caller. Read hc --skill once. Start a named agent with hc run --bg --name <name> -- <program> <task>, talk to it with hc send <name>, and wait for it with hc wait --children any. |
 | Solana documentation MCP | https://mcp.solana.com/mcp: current Solana, Anchor and MagicBlock documentation for program and client chain work. |
 | Miniflare | Runs the built Worker and a real D1 database in the Workers runtime, offline, inside the pnpm tests. No wrangler command runs in routine work. |
-| Playwright MCP | A headless browser (Brave, driven as Chromium) for browser checks. |
+| browse | The browser for checks: the real Brave, driven through its extension (the browse MCP). Open your own tabs and close them when done. |
 | Unity MCP relay | ~/.unity/relay/relay_linux --mcp, configured but disabled. Enable it only for work that drives a live Editor; builds, tests and imports still run through unity/tools/build.py. |
 | Blender MCP | ~/.local/bin/blender-mcp, for art tooling when an art task needs Blender. |
 | Skills | The plain-writing skill, stop-slop, is installed per assistant and applies to every player-facing string and document. |
